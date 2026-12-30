@@ -91,6 +91,7 @@ export default defineConfig({
     "tests/**",
     "WEBSITE.md",
     "README_EN.md",
+    "README_RU.md",
     "共读微信群.md",
   ],
   // Match literal source paths; titles may contain route-pattern characters like +.
