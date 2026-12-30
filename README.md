@@ -1,6 +1,6 @@
 # AI Agent Handbook
 
-中文 | [English](./README_EN.md) | [Русский (машинный)](./README_RU.md)
+中文 | [English](./README_EN.md) | [Русский (машинный)](https://github.com/unlight/ai-agent-handbook/blob/main/README_RU.md)
 
 **从模型到可靠的 Agent 系统**
 
