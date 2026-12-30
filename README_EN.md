@@ -1,6 +1,6 @@
 # AI Agent Handbook
 
-[中文](./README.md) | English | [Русский](./README_RU.md)
+[中文](./README.md) | English | [Русский (машинный)](./README_RU.md)
 
 **From models to reliable agent systems**
 
